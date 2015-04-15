@@ -28,10 +28,14 @@ Death happens when the player's character takes enough damage. On death, the pla
 ## Ships
 TODO
 
-## Ship Parts
-TODO
+### Power
 
-## Rooms
+### Oxygen
+
+### Thrust Balancer
+
+
+## Ship Parts
 TODO
 
 ## Crew
